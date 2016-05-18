@@ -19,11 +19,13 @@
 | **External Sensing** |
 | /arm_rgbd_cam/rgb/image_raw      | sensor_msgs/Image | Raw RGB image from sensor head camera |
 | /arm_rgbd_cam/depth/image_raw      | sensor_msgs/Image | Raw depth image from sensor head camera |
-| /arm_thermal_cam/image      | sensor_msgs/Image | Image from thermal camera |
+| /arm_thermal_cam/image      | sensor_msgs/Image | Image from thermal camera (Float temp value per pixel) |
 | /gripper_cam/image_raw      | sensor_msgs/Image | Image from gripper camera |
 | /spin_laser/scan      | sensor_msgs/LaserScan | (Unfiltered) spinning LIDAR scan |
 | /stab_laser/scan      | sensor_msgs/LaserScan | (Unfiltered) stabilized LIDAR scan |
 | **Processed Sensor Data** |
+| /arm_thermal_cam/image_converted | sensor_msgs/Image | Thermal image in 8bit grayscale format|
 | /move_group/scan_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity and distance (NOT self filtered) |
 | /move_group/scan_self_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity, distance and self seeing |
 | /scan_cloud_aggregated | sensor_msgs/PointCloud2 | Aggregated cloud from LIDAR at 1Hz (odom frame)|
+
