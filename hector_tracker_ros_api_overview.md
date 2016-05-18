@@ -21,3 +21,8 @@
 | /arm_rgbd_cam/depth/image_raw      | sensor_msgs/Image | Raw depth image from sensor head camera |
 | /arm_thermal_cam/image      | sensor_msgs/Image | Image from thermal camera |
 | /gripper_cam/image_raw      | sensor_msgs/Image | Image from gripper camera |
+| /spin_laser/scan      | sensor_msgs/LaserScan | (Unfiltered) spinning LIDAR scan |
+| /stab_laser/scan      | sensor_msgs/LaserScan | (Unfiltered) stabilized LIDAR scan |
+| **Processed Sensor Data** |
+| /move_group/scan_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity and distance (NOT self filtered) |
+| /move_group/scan_self_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity and distance (NOT self filtered) |
