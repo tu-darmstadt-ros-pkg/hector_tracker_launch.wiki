@@ -25,4 +25,5 @@
 | /stab_laser/scan      | sensor_msgs/LaserScan | (Unfiltered) stabilized LIDAR scan |
 | **Processed Sensor Data** |
 | /move_group/scan_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity and distance (NOT self filtered) |
-| /move_group/scan_self_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity and distance (NOT self filtered) |
+| /move_group/scan_self_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity, distance and self seeing |
+| /scan_cloud_aggregated | sensor_msgs/PointCloud2 | Aggregated cloud from LIDAR at 1Hz (odom frame)|
