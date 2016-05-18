@@ -28,4 +28,7 @@
 | /move_group/scan_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity and distance (NOT self filtered) |
 | /move_group/scan_self_filtered | sensor_msgs/LaserScan | Scan filtered for shadow, intensity, distance and self seeing |
 | /scan_cloud_aggregated | sensor_msgs/PointCloud2 | Aggregated cloud from LIDAR at 1Hz (odom frame)|
+| **Worldmodel Aggregated Data** |
+| /worldmodel_main/grid_map_low_level | nav_msgs/OccupancyGrid | Grid map generated from Octomap relative to base_link 0.15m to 0.7m slice **(used for 2D map currently)**|
+| /worldmodel_main/grid_map_upper_mid_level | nav_msgs/OccupancyGrid | Grid map generated from Octomap relative to base_link 0.7m to 1.5m slice|
 
