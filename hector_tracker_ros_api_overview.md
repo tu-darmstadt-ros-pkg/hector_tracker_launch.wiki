@@ -13,10 +13,10 @@
 | /tracker_controllers/arm_traj_controller/command   | [trajectory_msgs/JointTrajectory](http://docs.ros.org/jade/api/trajectory_msgs/html/msg/JointTrajectory.html)      | Topic interface for commanding arm trajectories |
 | /tracker_controllers/sensor_head_traj_controller/follow_joint_trajectory/goal      | [control_msgs/FollowJointTrajectoryAction](https://github.com/ros-controls/control_msgs/blob/indigo-devel/control_msgs/action/FollowJointTrajectory.action) | Action interface for commanding sensor head trajectories |
 | /tracker_controllers/sensor_head_traj_controller/command   | [trajectory_msgs/JointTrajectory](http://docs.ros.org/jade/api/trajectory_msgs/html/msg/JointTrajectory.html)      | Topic interface for commanding sensor head trajectories |
-| ** Internal Sensing ** |
+| **Internal Sensing** |
 | /imu_quat      | sensor_msgs/Imu | Estimated orientation quaternion from IMU |
 | /odom      | nav_msgs/Odometry | Estimated odometry |
-| ** External Sensing ** |
+| **External Sensing** |
 | /arm_rgbd_cam/rgb/image_raw      | sensor_msgs/Image | Raw RGB image from sensor head camera |
 | /arm_rgbd_cam/depth/image_raw      | sensor_msgs/Image | Raw depth image from sensor head camera |
 | /arm_thermal_cam/image      | sensor_msgs/Image | Image from thermal camera |
